@@ -1,0 +1,132 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+
+}
+
+body{
+    background-color: #ECF2F8;
+    color: white;
+    font-size: 16px;
+    font-family: 'Barlow Semi Condensed', sans-serif;
+}
+@media(min-width: 600px){
+    .container{
+        display: grid;
+        grid-template-columns: minmax(250px, auto) minmax(250px, auto);
+        grid-template-areas: "card1 card2"
+                         "card3 card4"
+                         "card5 card5";
+        gap: 32px;
+        padding: 32px;
+        align-items: unset;
+}
+}
+@media (min-width: 1100px) {
+    .container {
+        grid-template-columns: repeat(4, minmax(200px, auto));
+        grid-template-areas:
+        "card1 card1 card2 card5"
+        "card3 card4 card4 card5";
+    }
+}
+@media(max-width: 600px){
+    .card{
+        margin: 0;
+    }
+}
+
+.card{
+    border-radius: 10px;
+    padding: 32px 28px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 45px auto;
+    grid-template-rows: 16px 16px auto minmax(auto ,1fr);
+    grid-template-areas: "img name"
+    "img title"
+    "main main"
+    "quot quot";
+
+}
+
+.card1{
+    grid-area: card1;
+    background-color: #733FC8;
+    background-image: url(bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: 85% 0;
+}
+
+.card2{
+    grid-area: card2;
+    background-color: #19202D
+}
+
+.card3{
+    grid-area: card3;
+    background-color:#48556A
+}
+
+.card4{
+    grid-area: card4;
+    background-color: white;
+    color:#48556A;
+
+}
+
+.card5{
+    grid-area: card5;
+    background-color: white;
+    color: #48556A
+
+}
+
+.card_img{
+    grid-area: img;
+    width:auto;
+    height: 32px;
+    border-radius: 50%;
+    margin-top: 2px;
+}
+
+.accent-border{
+        border: 2px solid #A775F1;
+}
+
+.card_name{
+    grid-area: name;
+    font-size:13px;
+    font-weight: 500;
+
+}
+
+.card_title{
+    grid-area: title;
+    font-size: 11px;
+    opacity: 0.5;
+    margin-top: 2px;
+}
+
+.card_main{
+    grid-area:main;
+    font-size: 20px;
+    margin: 20px 0;
+    font-weight: 600;
+}
+
+.card_quot{
+    grid-area: quot;
+    font-size: 13px;
+    opacity: 0.7;
+    line-height: 1.6;
+}
+
+.attribute {
+    text-align: center;
+    font-size: 12px;
+    color: hsl(220, 15%, 55%);
+    margin-top: -25px;
+}
